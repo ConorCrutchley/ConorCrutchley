@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Welcome To My GitHub Profile
 
-I'm a **Frontend Developer** passionate about building performant, SEO-friendly websites and apps.  
+I'm a **Front-end Developer** passionate about building performant, SEO-friendly websites and apps.  
 Currently working with **React and TypeScript**, utilising various frameworks such as **Gatsby, Next.js, Astro.js and TanStack Start**, and exploring creative coding & animations.
 
 ---
